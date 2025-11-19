@@ -1,0 +1,21 @@
+{
+  "name": "my-porfolio-server",
+  "version": "1.0.0",
+  "description": "Daniel's porfolio server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "author": "Daniel Udeh",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.10",
+    "uuid": "^13.0.0"
+  }
+}

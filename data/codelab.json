@@ -1,0 +1,153 @@
+{
+  "codeLabs": [
+    {
+      "id": 1,
+      "title": "EasyVolts",
+      "description": "Modern technology solutions provider specializing in web and mobile development with cybersecurity expertise",
+      "tech": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Framer Motion",
+        "React Router",
+        "Swiper",
+        "Node.js",
+        "Express",
+        "JSON Server"
+      ],
+      "color": "#ff6b6b",
+      "github": "https://github.com/diddy0077/easyvolts",
+      "live": "https://easyvoltss.netlify.app/",
+      "difficulty": "Expert",
+      "icon": "Palette"
+    },
+    {
+      "id": 2,
+      "title": "BlogManager",
+      "description": "A modern blogging platform built with React and Tailwind CSS for creating, managing, and reading blog posts with commenting functionality",
+      "tech": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "React Router DOM",
+        "JSON Server",
+        "Lucide React",
+        "React Toastify"
+      ],
+      "color": "#4ecdc4",
+      "github": "https://github.com/diddy0077/blog-manager",
+      "live": "https://blog-manager-dev.netlify.app/",
+      "difficulty": "Intermediate",
+      "icon": "Code"
+    },
+    {
+      "id": 3,
+      "title": "React Jobs",
+      "description": "A modern job listing application built with React and Tailwind CSS for managing job postings",
+      "tech": [
+        "React",
+        "Tailwind CSS",
+        "React Router",
+        "MirageJS",
+        "LocalStorage",
+        "Lucide React",
+        "React Spinners",
+        "React Toastify",
+        "JSON Server"
+      ],
+      "color": "#575aa2",
+      "github": "https://github.com/diddy0077/react-jobs",
+      "live": "https://reactjob-listing.netlify.app/",
+      "difficulty": "Intermediate",
+      "icon": "Zap"
+    },
+    {
+      "id": 4,
+      "title": "Interactive Quiz App",
+      "description": "A sleek and interactive quiz application that tests users on multiple categories with real-time scoring and feedback. Built with HTML, CSS, and JavaScript to showcase dynamic DOM manipulation and state management.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "color": "#f9ca24",
+      "github": "https://github.com/diddy0077/Quiz-App",
+      "live": "https://diddy0077.github.io/Quiz-App/",
+      "difficulty": "Intermediate",
+      "icon": "Gamepad2"
+    },
+    {
+      "id": 5,
+      "title": "Rock Paper Scissors Game",
+      "description": "A stylish, animated Rock-Paper-Scissors game that lets users compete against the computer. Built using HTML, CSS, and JavaScript with real-time score tracking and conditional logic to determine round results.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "color": "#ff9ff3",
+      "github": "https://github.com/diddy0077/Rock-Paper-Scissors",
+      "live": "https://diddy0077.github.io/Rock-Paper-Scissors/",
+      "difficulty": "Intermediate",
+      "icon": "Code"
+    },
+    {
+      "id": 6,
+      "title": "Manage – Responsive Landing Page",
+      "description": "A clean and modern landing page built with Tailwind CSS. Features include a responsive layout, mobile-first navigation, and semantic HTML for accessibility.",
+      "tech": [
+        "React",
+        "Tailwind"
+      ],
+      "color": "#54a0ff",
+      "github": "https://github.com/diddy0077/manage",
+      "live": "https://diddy0077.github.io/manage/",
+      "difficulty": "Intermediate",
+      "icon": "Zap"
+    },
+    {
+      "id": 7,
+      "title": "Halcyon Theme Landing Page",
+      "description": "This project is a visually appealing landing page for the Halcyon theme, showcasing its color palette and supported editors (VS Code, Sublime, Atom, iTerm, Hyper).",
+      "tech": [
+        "React",
+        "Tailwind"
+      ],
+      "color": "#54a0ff",
+      "github": "https://github.com/diddy0077/halcyon-theme",
+      "live": "https://shiny-moxie-afff24.netlify.app/",
+      "difficulty": "Intermediate",
+      "icon": "Palette"
+    },
+    {
+      "id": 8,
+      "title": "🎲 Tenzies Game",
+      "description": "A fast-paced dice-rolling game built with React and Vite. Players roll 10 dice and try to get all numbers to match by strategically holding and re-rolling.",
+      "tech": [
+        "React",
+        "Tailwind",
+        "JavaScript"
+      ],
+      "color": "#54a0ff",
+      "github": "https://github.com/diddy0077/tenzies-game",
+      "live": "https://diddy0077.github.io/tenzies-game/",
+      "difficulty": "Intermediate",
+      "icon": "Code"
+    },
+    {
+      "id": 9,
+      "title": "To-Do List App",
+      "description": "A minimalist and functional To-Do List application that allows users to add, complete, and delete tasks. Also features a dark mood toggle.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "color": "#4ecdc4",
+      "github": "https://github.com/diddy0077/Todo-List-App",
+      "live": "https://diddy0077.github.io/Todo-List-App/",
+      "difficulty": "Intermediate",
+      "icon": "Gamepad2"
+    }
+  ]
+}
